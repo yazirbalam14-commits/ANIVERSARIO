@@ -1,4 +1,4 @@
-const targetDate = new Date('2026-04-28T00:00:00').getTime();
+const targetDate = new Date('2026-04-28T16:00:00').getTime();
 let currentScene = 0, currentSongIndex = 0, bgInterval;
 let gatoDifficulty = 'hard';
 let scores = { player: 0, cpu: 0 };
